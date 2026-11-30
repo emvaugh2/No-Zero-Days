@@ -7,6 +7,10 @@ I don't have a true guideline or objectives for each day because I'm currently i
 
 Some days I may barely get anything done and other days I may go extremely hard. The point here is to stay consistent and honest with myself because it's time to finally get this done. Thanks for tuning in. 
 
+
+Day 69 - 11/30/2026
+- Putting in 10 applications today and doing some review. 
+
 Day 68 - 11/29/2026
 - Passed the mock interview! Got my feedback. Now I can officially start putting myself out there. Lets get it done. I have a really good feeling about this.
 - I'll do some quick review today as well.
