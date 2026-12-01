@@ -9,7 +9,8 @@ Some days I may barely get anything done and other days I may go extremely hard.
 
 
 Day 69 - 11/30/2026
-- Putting in 10 applications today and doing some review. 
+- Putting in 10 applications today and doing some review.
+- Watched new videos and reviewed older videos regarding the interview and application process in 1% University. Taking notes on everything. 
 
 Day 68 - 11/29/2026
 - Passed the mock interview! Got my feedback. Now I can officially start putting myself out there. Lets get it done. I have a really good feeling about this.
