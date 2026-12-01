@@ -9,9 +9,10 @@ Some days I may barely get anything done and other days I may go extremely hard.
 
 
 Day 70 - 12/01/2026
-- Review K8s manifest files. Completed a Kubernetes lab in Kode Kloud to keep kubectl skills sharp.
+- Review K8s manifest files. Completed a Kubernetes lab in Kode Kloud to keep kubectl skills sharp. Also reviewed persistent volumes in K8s.
 - Submitting 10 job applications
 - Reviewed the 1% University applying and recruiting strategy. Took notes so I can optimize that process
+- Updated my Indeed profile. Halfway updated my Dice profile as well. 
 - 
 
 Day 69 - 11/30/2026
