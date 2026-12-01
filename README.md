@@ -8,6 +8,12 @@ I don't have a true guideline or objectives for each day because I'm currently i
 Some days I may barely get anything done and other days I may go extremely hard. The point here is to stay consistent and honest with myself because it's time to finally get this done. Thanks for tuning in. 
 
 
+Day 70 - 12/01/2026
+- Review K8s manifest files. Completed a Kubernetes lab in Kode Kloud to keep kubectl skills sharp.
+- Submitting 10 job applications
+- Reviewed the 1% University applying and recruiting strategy. Took notes so I can optimize that process
+- 
+
 Day 69 - 11/30/2026
 - Putting in 10 applications today and doing some review.
 - Watched new videos and reviewed older videos regarding the interview and application process in 1% University. Taking notes on everything. 
