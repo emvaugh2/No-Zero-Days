@@ -7,13 +7,14 @@ I don't have a true guideline or objectives for each day because I'm currently i
 
 Some days I may barely get anything done and other days I may go extremely hard. The point here is to stay consistent and honest with myself because it's time to finally get this done. Thanks for tuning in. 
 
+Day 71 - 12/02/2026
+- Submitted 10 job applications
 
 Day 70 - 12/01/2026
 - Review K8s manifest files. Completed a Kubernetes lab in Kode Kloud to keep kubectl skills sharp. Also reviewed persistent volumes in K8s.
-- Submitting 10 job applications
+- Submitting 37 job applications
 - Reviewed the 1% University applying and recruiting strategy. Took notes so I can optimize that process
 - Updated my Indeed profile. Halfway updated my Dice profile as well. 
-- 
 
 Day 69 - 11/30/2026
 - Putting in 10 applications today and doing some review.
