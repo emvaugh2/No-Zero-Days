@@ -7,6 +7,11 @@ I don't have a true guideline or objectives for each day because I'm currently i
 
 Some days I may barely get anything done and other days I may go extremely hard. The point here is to stay consistent and honest with myself because it's time to finally get this done. Thanks for tuning in. 
 
+
+Day 73 - 12/04/2026
+- Applied for 10 more jobs.
+- Did 10 mock interview questions and forced myself to answer them in 1-2 sentences. 
+
 Day 72 - 12/03/2026
 - Reviewed Azure Front Door benefits to make sure I fully understand it. Also went over the CRC short script.
 - Applied fo 10 more jobs. 
