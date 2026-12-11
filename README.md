@@ -7,6 +7,11 @@ I don't have a true guideline or objectives for each day because I'm currently i
 
 Some days I may barely get anything done and other days I may go extremely hard. The point here is to stay consistent and honest with myself because it's time to finally get this done. Thanks for tuning in. 
 
+Day 80 - 12/11/2026
+- Had an interview yesterday. It went well.
+- Found out I had a lot of issues with my resume. I'm going to fix this.
+- A couple of my network contacts confirmed they would refer me internally. 
+
 Day 76 - 12/07/2026
 - Redid 2 Git labs and made sure I fully understood the workflows. Also discovered the `git show` command which is GREAT
 - Completed 2 AWS labs for 100 Days of Cloud.
