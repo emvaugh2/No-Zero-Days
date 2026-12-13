@@ -7,6 +7,9 @@ I don't have a true guideline or objectives for each day because I'm currently i
 
 Some days I may barely get anything done and other days I may go extremely hard. The point here is to stay consistent and honest with myself because it's time to finally get this done. Thanks for tuning in. 
 
+Day 81 - 12/12/2026
+- Not much unfortunately. 
+
 Day 80 - 12/11/2026
 - Had an interview yesterday. It went well.
 - Found out I had a lot of issues with my resume. I'm going to fix this.
