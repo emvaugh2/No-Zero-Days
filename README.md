@@ -7,6 +7,10 @@ I don't have a true guideline or objectives for each day because I'm currently i
 
 Some days I may barely get anything done and other days I may go extremely hard. The point here is to stay consistent and honest with myself because it's time to finally get this done. Thanks for tuning in. 
 
+
+Day 83 - 12/14/2026
+- Missed another day. Darn. 
+
 Day 81 - 12/12/2026
 - Not much unfortunately. 
 
