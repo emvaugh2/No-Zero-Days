@@ -9,7 +9,11 @@ Some days I may barely get anything done and other days I may go extremely hard.
 
 
 Day 83 - 12/14/2026
-- Missed another day. Darn. 
+- Revised 3 Git labs for practice.
+- Completed 3 AWS labs.
+- Had AI quiz me on 10 questions.
+- Sent resume to Yanna
+- Fixed up resume a little more
 
 Day 81 - 12/12/2026
 - Not much unfortunately. 
