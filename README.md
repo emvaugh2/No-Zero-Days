@@ -8,6 +8,10 @@ I don't have a true guideline or objectives for each day because I'm currently i
 Some days I may barely get anything done and other days I may go extremely hard. The point here is to stay consistent and honest with myself because it's time to finally get this done. Thanks for tuning in. 
 
 
+Day 92 - 12/23/2026
+- Reading the Kubernetes Up and Running book by O'Reilly. Just to learn a few concepts from that interview. 
+
+
 Day 91 - 12/22/2026
 - Had a DevOps Engineer interview today. Technical round. I did my best but we'll see what happens. 
 
