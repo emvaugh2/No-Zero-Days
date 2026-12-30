@@ -8,6 +8,9 @@ I don't have a true guideline or objectives for each day because I'm currently i
 Some days I may barely get anything done and other days I may go extremely hard. The point here is to stay consistent and honest with myself because it's time to finally get this done. Thanks for tuning in. 
 
 
+Day 98 - 12/29/2026
+- Nothing
+
 Day 97 - 12/28/2026
 - Nothing
 
